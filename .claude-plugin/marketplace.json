@@ -1,15 +1,12 @@
 {
   "name": "kenny-cowork-marketplace",
   "owner": { "name": "Kenny", "email": "pentaxzs@gmail.com" },
-  "metadata": { "description": "Kenny의 Cowork 자동화 플러그인 모음", "version": "1.0.0" },
   "plugins": [
     {
       "name": "yahoo-japan-brief",
-      "source": ".",
-      "description": "Yahoo! JAPAN 뉴스에서 일본 경제·IT·디자인 이슈를 병렬로 조사해 요약하고 카카오톡 '나와의 채팅'으로 전송합니다.",
-      "version": "1.0.0",
-      "category": "research",
-      "keywords": ["yahoo", "japan", "news", "research", "kakaotalk", "brief"]
+      "displayName": "Yahoo Japan Brief",
+      "source": "./yahoo-japan-brief",
+      "description": "Yahoo! JAPAN 뉴스에서 일본 경제·IT·디자인 이슈를 병렬로 조사해 요약하고 카카오톡 '나와의 채팅'으로 전송합니다."
     }
   ]
 }

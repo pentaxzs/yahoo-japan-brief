@@ -1,0 +1,6 @@
+{
+  "name": "yahoo-japan-brief",
+  "version": "1.0.0",
+  "description": "Claude for Chrome으로 Yahoo! JAPAN 뉴스의 경제·IT·디자인 이슈를 병렬 조사해 요약하고 카카오톡 '나와의 채팅'으로 전송하는 워크플로우 플러그인.",
+  "author": { "name": "Kenny", "email": "pentaxzs@gmail.com" }
+}
